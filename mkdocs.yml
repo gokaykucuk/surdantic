@@ -1,0 +1,77 @@
+site_name: Surdantic
+site_description: A Pydantic-first Python framework for SurrealDB
+site_author: Surdantic Contributors
+site_url: https://github.com/your-username/surdantic
+
+repo_name: surdantic
+repo_url: https://github.com/your-username/surdantic
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            show_source: true
+            show_root_heading: true
+            heading_level: 2
+            members_order: source
+            separate_signature: true
+            docstring_style: google
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Installation: getting-started/installation.md
+      - Quick Start: getting-started/quickstart.md
+  - Guide:
+      - Models: guide/models.md
+      - Authentication: guide/authentication.md
+      - Authorization: guide/authorization.md
+      - API Endpoints: guide/api.md
+      - SSE Subscriptions: guide/sse.md
+      - Background Workers: guide/workers.md
+      - Middleware: guide/middleware.md
+  - API Reference:
+      - Surdantic: api/surdantic.md
+      - Model: api/model.md
+      - Auth: api/auth.md
+      - Config: api/config.md
+      - Exceptions: api/exceptions.md
+  - Contributing: contributing.md
